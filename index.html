@@ -818,15 +818,13 @@ a.info-card:not(.reveal):hover{transform:translateY(-5px);box-shadow:var(--shado
 @media(prefers-reduced-motion:reduce){.spin-hint .ico{animation:none}}
 
 /* ===== Chữ đầu trang nổi bật, ảnh sản phẩm mới ===== */
-.hero-shade{background:linear-gradient(90deg,#143A11 0%,#143A11 39%,rgba(20,58,17,.93) 46%,rgba(20,58,17,.5) 55%,rgba(20,58,17,0) 66%)}
-.hero-film h1{color:#FFFFFF;font-weight:600}
+.hero-shade{background:linear-gradient(90deg,rgba(13,38,10,.95) 0%,rgba(13,38,10,.90) 28%,rgba(13,38,10,.62) 44%,rgba(13,38,10,.18) 60%,rgba(13,38,10,0) 70%)}
+.hero-film h1{color:#FFFFFF;font-weight:600;text-shadow:0 2px 18px rgba(8,26,6,.55)}
 .hero-film h1 em{color:#D2F58C;font-weight:600}
-.hero-film .eyebrow{color:#D2F58C;font-size:.82rem}
-.hero-film .lead{color:#FFFFFF}
+.hero-film .eyebrow{color:#D2F58C}
+.hero-film .lead{color:#FFFFFF;text-shadow:0 1px 10px rgba(8,26,6,.6)}
 .hero-film .hero-note,.hero-film .hero-note .ico{color:#E6F2D3}
-.hero-film .btn-lime{background:#D2F58C}.hero-film .btn-lime:hover{background:#E2FBA9}
-.hero-film .btn-outline-light{border-color:rgba(255,255,255,.75)}
-.hero-film .fall{left:52%}
+.hero-film .fall{left:45%}
 .product-art .pot-wrap,.product-card:hover .product-art .pot-wrap{position:absolute;inset:0;width:100%;height:100%;transform:none}
 .product-art::before,.product-art.combo::before{display:none}
 .pot-img{object-fit:cover}
@@ -835,25 +833,24 @@ a.info-card:not(.reveal):hover{transform:translateY(-5px);box-shadow:var(--shado
 .product-tags .pill{box-shadow:0 4px 12px rgba(20,58,17,.22)}.product-tags .pill:not(.dark):not(.coco){background:#fff}
 .art-card:not(.spin):has(.pot-wrap){padding:0;aspect-ratio:4/3;min-height:0}.art-card:not(.spin):has(.pot-wrap)::before{display:none}
 .art-card .pot-wrap{position:absolute;inset:0;width:100%;height:100%}
-.art-cap{font-size:.8rem;color:var(--muted);margin:12px 4px 0;line-height:1.55}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.gal-btn{padding:0;border:2px solid transparent;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:none;cursor:pointer;transition:border-color .2s,transform .2s}
+.gal-btn img{width:100%;height:100%;object-fit:cover;display:block}.gal-btn:hover{transform:translateY(-2px)}.gal-btn.on{border-color:var(--leaf)}.gal-btn:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
 .cart-thumb .pot-wrap{width:100%}
 .fly-pot{object-fit:cover;border-radius:50%;border:4px solid #fff}
 .more-txt{display:none}
 .is-scrolled .logo-tab{padding-left:0}
-@media(max-width:1180px) and (min-width:761px){.hero-vid img,.hero-vid video{object-position:84% 58%}.hero-film .hero-copy{max-width:44vw}.hero-film h1{font-size:clamp(2.4rem,5.2vw,3.6rem)}}
+@media(max-width:1180px) and (min-width:761px){.hero-vid img,.hero-vid video{object-position:82% 58%}.hero-film .hero-copy{max-width:50vw}}
+.photo-section img[src*='that-hai-co']{object-fit:cover;object-position:50% 45%;padding:0;width:100%}
 @media(max-width:760px){
-  .hero-film{display:block;min-height:0}
-  .hero-film .hero-vid{position:relative;inset:auto;height:clamp(200px,31svh,340px)}
-  .hero-vid img,.hero-vid video{object-position:50% 21%}
-  .hero-shade{display:none}
-  .hero-film .fall{left:0;bottom:auto;height:clamp(200px,31svh,340px)}
-  .hero-film .container{width:100%;margin-top:-24px;padding:20px 4% 30px;background:var(--forest-3);border-radius:26px 26px 0 0}
-  .hero-film .hero-copy{max-width:none}
-  .hero-film .vid-toggle{top:14px;bottom:auto}
+  .hero-shade{background:linear-gradient(180deg,rgba(13,38,10,0) 22%,rgba(13,38,10,.66) 38%,rgba(13,38,10,.90) 54%,rgba(13,38,10,.97) 100%)}
+  .hero-vid img,.hero-vid video{object-position:50% 72%}
+  .hero-film{min-height:clamp(540px,calc(100svh - 112px),760px)}.hero-film .container{padding-bottom:62px}
+  .hero-film .actions{display:grid;grid-template-columns:1.18fr 1fr;gap:8px}.hero-film .actions .btn{width:100%;padding-left:8px;padding-right:8px;font-size:.88rem;white-space:nowrap}
+  .hero-film .fall{left:0;bottom:55%}
 }
 @media(max-width:480px){
-  .hero-film h1{font-size:clamp(2.35rem,11.4vw,2.9rem)}.hero-film .lead{font-size:.97rem;line-height:1.52;margin-bottom:16px}
-  .hero-film .eyebrow{font-size:.72rem;letter-spacing:.12em}
+  .hero-film h1{font-size:2.6rem}.hero-film .lead{font-size:.97rem;line-height:1.52}.hero-film .eyebrow{font-size:.72rem;letter-spacing:.12em}
   .product-actions .icon-btn{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:.92rem;color:var(--forest)}
   .more-txt{display:inline}
 }
@@ -1038,6 +1035,9 @@ function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'
 function money(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'đ';}
 function num(n){var v=parseInt(String(n||'').replace(/[^0-9]/g,''),10);return isFinite(v)?v:0;}
 function potBody(){return '<ellipse cx="150" cy="224" rx="86" ry="16" fill="rgba(20,58,17,.16)"/><path d="M96 114 L113 210 Q150 222 187 210 L204 114 Z" fill="#B37441"/><path d="M96 114 L113 210 Q128 217 141 218 Q122 173 118 114 Z" fill="#98552F"/><path d="M204 114 L187 210 Q176 216 163 218 Q185 170 188 114 Z" fill="#C98A54"/><path d="M123 121 Q126 160 131 197M144 122 Q145 165 147 207M168 122 Q166 165 163 202M182 121 Q177 160 171 196" stroke="#8B4F2B" stroke-width="1.8" stroke-linecap="round" fill="none" opacity=".55"/><path d="M110 140 Q113 164 117 183M156 137 Q157 166 157 190M194 136 Q190 165 184 186" stroke="#E4B27E" stroke-width="1.4" stroke-linecap="round" fill="none" opacity=".5"/><ellipse cx="150" cy="114" rx="54" ry="15" fill="#8C542B"/><ellipse cx="150" cy="111" rx="54" ry="15" fill="#C98A54"/><ellipse cx="150" cy="111" rx="45" ry="10" fill="#4A3423"/><path d="M150 110 C148 82 146 70 151 47" stroke="#275A1B" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M148 87 C121 86 105 67 103 48 C126 47 146 61 148 87Z" fill="#3D9B0D"/><path d="M150 76 C165 50 188 44 207 47 C201 71 179 85 150 84Z" fill="#275A1B"/><path d="M151 61 C143 39 147 21 158 9 C174 23 173 45 151 61Z" fill="#5CB411"/><path d="M148 87 C132 80 116 68 110 54M150 84 C165 73 181 62 194 53M151 58 C153 42 157 29 160 19" stroke="#DDF0C1" stroke-width="1.7" fill="none" stroke-linecap="round" opacity=".7"/>';}
+var GAL={small:[['sp-nho','Chậu nhỏ Ø10'],['that-chau-nho','Chậu nhỏ đặt giữa lá xanh'],['soi-nho','Cận cảnh sợi xơ dừa của chậu nhỏ']],medium:[['sp-trung','Chậu trung Ø12'],['that-hai-co','Chậu trung (trái) cạnh chậu nhỏ (phải)'],['that-chau-trung','Cận cảnh sợi xơ dừa của chậu trung']],combo:[['sp-combo','Hai cỡ chậu: Ø12 (trái) và Ø10 (phải)'],['that-hai-co','Hai cỡ chậu đặt giữa lá xanh'],['that-chau-trung','Cận cảnh sợi xơ dừa của chậu trung']]};
+function gallery(k){return '<div class="gal">'+GAL[k].map(function(g,i){return '<button type="button" class="gal-btn'+(i?'':' on')+'" data-gal="assets/img/web/'+g[0]+'.webp" data-cap="'+g[1]+'" aria-label="Xem ảnh: '+g[1]+'" aria-pressed="'+(i?'false':'true')+'"><img src="assets/img/web/'+g[0]+'.webp" alt="" loading="lazy" decoding="async"></button>';}).join('')+'</div>';}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-gal]');if(!b)return;var im=b.closest('.split-visual').querySelector('[data-gal-main] .pot-img');im.src=b.getAttribute('data-gal');im.alt=b.getAttribute('data-cap');b.parentNode.querySelectorAll('.gal-btn').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});});
 function potArt(kind){var src=IMG[kind]||IMG.medium;return '<div class="pot-wrap"><img class="pot-img" src="'+src+'" alt="'+(IMG_ALT[kind]||IMG_ALT.medium)+'" loading="lazy" decoding="async"></div>';}
 function lbl(t){return '<span class="pill">'+t+'</span>';}
 function btnA(text,href,variant,extra){return '<a class="btn '+(variant||'btn-primary')+'" href="'+href+'"'+(extra||'')+'>'+text+'</a>';}
@@ -1091,7 +1091,7 @@ var nextBtn=id==='nho'?btnA('Xem bộ trung','#/san-pham/trung','btn-secondary',
 var extra={nho:[['Gieo vừa đủ cho góc nhỏ','Nếu bạn muốn thử hai giống rau, hãy chia chậu thành hai nhóm và ghi ngày gieo lên từng nhãn. Khi những chiếc lá đầu tiên xuất hiện, bạn sẽ dễ nhận ra nhóm nào cần chăm thêm.'],['Kích thước từng chậu','Miệng 10 cm · đáy 6,5 cm · cao 9 cm. Chậu tròn, ép khuôn từ xơ dừa và mủ cao su tự nhiên, giữ màu nguyên liệu.'],['Trước khi gieo','Xếp thử chậu vào khay khi còn khô. Thêm giá thể tơi xốp, chừa 1–2 cm dưới miệng để khi tưới nước không cuốn hạt ra ngoài.']],trung:[['Khi nào nên chọn cỡ trung?','Nếu giống cây bạn trồng cần bầu lớn hơn cỡ 10 cm, hãy thử cỡ trung. Đo khoảng trống giữa các ô khay để miệng chậu liền kề không chèn lên nhau.'],['Kích thước từng chậu','Miệng 12 cm · đáy 7,5 cm · cao 10,5 cm. Chậu tròn bằng xơ dừa và mủ cao su tự nhiên, không nhuộm phẩm màu công nghiệp.'],['Đừng tưới theo thói quen cũ','Lượng giá thể thay đổi có thể làm thời gian giữ ẩm khác đi. Trước mỗi lần tưới, kiểm tra giá thể thay vì chỉ nhìn màu thành chậu.']],combo:[['Một hộp, hai lựa chọn','Dành nhóm nhỏ cho hạt rau và nhóm trung cho cây cần nhiều giá thể. Hoặc gieo cùng một giống ở hai cỡ để xem cỡ nào hợp với khay và cách tưới của bạn hơn.'],['Kiểm tra nhanh khi mở hộp','10 chậu nhỏ: miệng 10, đáy 6,5, cao 9 cm. 10 chậu trung: miệng 12, đáy 7,5, cao 10,5 cm. Tách nhẹ từng chậu và giữ lại nhãn lô nếu cần hỗ trợ.'],['Mua mấy bộ là đủ?','Hai bộ hỗn hợp gồm 20 chậu nhỏ và 20 chậu trung. Nếu chỉ cần một cỡ, hãy chọn bộ 10 để khỏi dư chậu không dùng đến.']]}[id];
 var related=Object.keys(PRODUCTS).filter(function(k){return k!==id;});
 return pageHead({crumbs:[['Trang chủ','#/'],['Sản phẩm','#/san-pham'],[p.name]],eyebrow:p.size+' · '+p.short,title:p.name,lead:leads[id],actions:btnB('Thêm vào giỏ','data-add="'+id+'"','btn-primary','cart')+btnA('Cách gieo hạt','#/huong-dan','btn-secondary','')+nextBtn})+
-'<section class="section tight"><div class="container"><div class="split"><div class="split-visual"><div class="art-card">'+potArt(p.art)+'<div class="art-note n1">'+icon('box')+'<span>'+p.pot+'</span></div><div class="art-note n2">'+icon('leaf')+'<span>'+p.size+'</span></div></div><p class="art-cap">Ảnh 3D minh họa đủ số chậu trong bộ. Cây và giá thể không kèm theo; xem ảnh chụp thật ở cuối trang.</p></div><div><span class="eyebrow">'+p.size+' · '+p.short+'</span><h2 style="margin:12px 0 14px">'+titles[id]+'</h2><p class="lead">'+p.long+'</p><div class="product-specs" style="margin:20px 0"><span class="spec">'+p.dims+'</span><span class="spec">'+p.pot+'</span><span class="spec">'+p.weight+'</span><span class="spec">'+p.volume+'</span></div><div class="summary-card" style="position:static;margin-top:22px"><div class="summary-row total" style="border-top:0;margin-top:0;padding-top:0"><span>Giá bán lẻ</span><span>'+money(p.price)+' / bộ</span></div><p class="summary-note">Giá bán lẻ áp dụng cho một bộ. Phí vận chuyển được xác nhận theo địa chỉ nhận hàng trước khi bạn đồng ý đặt.</p><div class="actions" style="margin-top:16px">'+btnB('Thêm vào giỏ','data-add="'+id+'"','btn-primary btn-block','cart')+'</div></div></div></div></div></section>'+
+'<section class="section tight"><div class="container"><div class="split"><div class="split-visual"><div class="art-card" data-gal-main>'+potArt(p.art)+'<div class="art-note n2">'+icon('leaf')+'<span>'+p.size+'</span></div></div>'+gallery(p.art)+'</div><div><span class="eyebrow">'+p.size+' · '+p.short+'</span><h2 style="margin:12px 0 14px">'+titles[id]+'</h2><p class="lead">'+p.long+'</p><div class="product-specs" style="margin:20px 0"><span class="spec">'+p.dims+'</span><span class="spec">'+p.pot+'</span><span class="spec">'+p.weight+'</span><span class="spec">'+p.volume+'</span></div><div class="summary-card" style="position:static;margin-top:22px"><div class="summary-row total" style="border-top:0;margin-top:0;padding-top:0"><span>Giá bán lẻ</span><span>'+money(p.price)+' / bộ</span></div><p class="summary-note">Giá bán lẻ áp dụng cho một bộ. Phí vận chuyển được xác nhận theo địa chỉ nhận hàng trước khi bạn đồng ý đặt.</p><div class="actions" style="margin-top:16px">'+btnB('Thêm vào giỏ','data-add="'+id+'"','btn-primary btn-block','cart')+'</div></div></div></div></div></section>'+
 '<section class="section paper"><div class="container"><div class="narrow prose"><h2>Vì sao nên chọn bộ này?</h2>'+extra.map(function(x){return '<h3>'+x[0]+'</h3><p>'+x[1]+'</p>';}).join('')+'<div class="callout info">'+icon('info')+'<span>Chậu được ép khuôn từ xơ dừa và mủ cao su tự nhiên, không nhuộm phẩm màu công nghiệp. Màu thật của từng chậu có thể chênh lệch nhẹ theo lô nguyên liệu.</span></div></div></div></section>'+
 '<section class="section"><div class="container"><div class="mid">'+sectionHead('Thông số','Quy cách từng mã hàng','Hai cỡ dùng chung vật liệu chính: sợi xơ dừa sơ chế và mủ cao su tự nhiên.','')+'<div class="table-wrap"><table class="spec-table"><tbody><tr><td>Tên bộ</td><td><b>'+p.name+'</b></td></tr><tr><td>Kích thước</td><td>'+p.dims+'</td></tr><tr><td>Khối lượng tịnh</td><td>'+p.weight+' · '+p.pack+'</td></tr><tr><td>Thể tích hình học gần đúng</td><td>'+p.volume+'</td></tr><tr><td>Vật liệu</td><td>Sợi xơ dừa sơ chế và mủ cao su tự nhiên, không nhuộm phẩm màu công nghiệp</td></tr><tr><td>Trong hộp</td><td>Chậu + thẻ hướng dẫn. Hạt giống và giá thể riêng theo loại cây bạn trồng.</td></tr></tbody></table></div><p class="small muted" style="margin-top:10px">Thể tích ước tính theo hình nón cụt ngoài, chưa trừ độ dày thành và đáy, không phải dung tích chứa giá thể thực đo. Mã vạch EAN/GTIN và hạn sử dụng chưa được xác nhận.</p></div></div></section>'+
 '<section class="section sage"><div class="container">'+sectionHead('Xem tiếp','Bạn có thể cần thêm','','')+'<div class="content-grid-2">'+productMini(related[0])+productMini(related[1])+'</div></div></section>'+pageEnd([['Sản phẩm','#/san-pham'],['So sánh kích thước','#/cam-nang/chon-co']]);
@@ -1427,7 +1427,7 @@ document.addEventListener('click',function(e){var t=e.target.closest?e.target.cl
   var f=t.closest('[data-film]'),m=document.createElement('video');m.controls=true;m.playsInline=true;m.poster='assets/img/web/phim-dau-xanh.webp';m.src='assets/video/phim-dau-xanh.mp4';m.setAttribute('aria-label','Phim Đậu Xanh đi tìm bầu trời');f.innerHTML='';f.appendChild(m);var p=m.play();if(p&&p.catch)p.catch(function(){});m.focus();});
 var LEAVES='<div class="fall" aria-hidden="true">'+[[6,0,17,20],[19,6,21,14],[34,11,19,18],[48,3,23,13],[61,9,18,21],[74,1,22,15],[88,7,20,19]].map(function(v,i){return '<svg viewBox="0 0 24 24" style="left:'+v[0]+'%;width:'+v[3]+'px;animation-delay:-'+v[1]+'s;animation-duration:'+v[2]+'s"><path d="M3 21C2 9 9 3 21 3c0 12-6 19-18 18Z" fill="'+(i%2?'#5CB411':'#9BCB55')+'"/><path d="M3 21C8 14 13 9 19 5" stroke="#F6F2EA" stroke-width="1" fill="none"/></svg>';}).join('')+'</div>';
 var IMG={small:'assets/img/web/sp-nho.webp',medium:'assets/img/web/sp-trung.webp',combo:'assets/img/web/sp-combo.webp'};
-var IMG_ALT={small:'Ảnh minh họa bộ 10 chậu ươm xơ dừa cỡ nhỏ Ø10',medium:'Ảnh minh họa bộ 10 chậu ươm xơ dừa cỡ trung Ø12',combo:'Ảnh minh họa bộ 20 chậu ươm xơ dừa: 10 chậu nhỏ Ø10 và 10 chậu trung Ø12'};
+var IMG_ALT={small:'Chậu ươm xơ dừa LeafyLoop cỡ nhỏ Ø10',medium:'Chậu ươm xơ dừa LeafyLoop cỡ trung Ø12',combo:'Hai cỡ chậu ươm xơ dừa LeafyLoop: Ø12 bên trái và Ø10 bên phải'};
 function shot(src,cap,cls){return '<figure class="shot '+(cls||'')+'"><button type="button" data-shot="'+src+'" data-cap="'+esc(cap)+'" aria-label="Xem ảnh lớn: '+esc(cap)+'"><img src="'+src+'" alt="'+esc(cap)+'" loading="lazy" decoding="async"></button><figcaption>'+esc(cap)+'</figcaption></figure>';}
 function photoSection(eyebrow,title,lead,items){
   var grid=items.map(function(it){return shot(it[0],it[1],it[2]||'');}).join('');
@@ -1436,11 +1436,11 @@ function photoSection(eyebrow,title,lead,items){
 var PHOTO_SPEC=[['assets/img/thong-so-san-pham.jpg','Bảng quy cách từng mã hàng LeafyLoop','wide']];
 var PHOTO_FIELD=[['assets/img/canh-dong-co-1.jpg','Chậu xơ dừa xếp trên cỏ'],['assets/img/canh-dong-co-2.jpg','Chậu nhỏ Ø10 và chậu trung Ø12 đặt cạnh nhau'],['assets/img/canh-dong-co-3.jpg','Chậu xếp chồng, thấy rõ lớp xơ dừa ép khuôn']];
 var EXTRAS={
-  'home':function(){return photoSection('Hình ảnh thực tế','Chậu xơ dừa trong vườn ươm','Ảnh chụp trực tiếp tại LeafyLoop: chậu xếp trên cỏ, so sánh hai cỡ Ø10 – Ø12 và thùng đóng hàng cho nhà vườn.',PHOTO_FIELD.concat([['assets/img/web/that-hai-co.webp','So sánh cỡ Ø10 (trái) và Ø12 (phải)','wide']]));},
+  'home':function(){return photoSection('Hình ảnh thực tế','Chậu xơ dừa trong vườn ươm','Ảnh chụp trực tiếp tại LeafyLoop: chậu xếp trên cỏ, so sánh hai cỡ Ø10 – Ø12 và thùng đóng hàng cho nhà vườn.',PHOTO_FIELD.concat([['assets/img/web/that-hai-co.webp','So sánh cỡ Ø12 (trái) và Ø10 (phải)','wide']]));},
   'san-pham':function(){return photoSection('Danh mục & đóng gói','Ba bộ chậu và thùng hàng cho nhà vườn','',PHOTO_FIELD.concat([['assets/img/danh-muc-san-pham.jpg','Danh mục ba bộ: bộ 10 chậu Ø10, bộ 10 chậu Ø12, bộ 20 hỗn hợp','wide'],['assets/img/thung-dung-san-pham.jpg','Thùng carton 200 chậu cỡ trung Ø12, kích thước thùng 51 × 39 × 34 cm','wide'],['assets/img/thong-so-san-pham.jpg','Bảng quy cách từng mã hàng','wide']]));},
   'san-pham/nho':function(){return photoSection('Ảnh thực tế','Bộ 10 chậu nhỏ Ø10','',[['assets/img/web/that-chau-nho.webp','Chậu nhỏ Ø10: miệng 10 cm · đáy 6,5 cm · cao 9 cm'],['assets/img/canh-dong-co-1.jpg','Chậu nhỏ xếp trên cỏ'],['assets/img/thong-so-san-pham.jpg','Bảng quy cách từng mã hàng','wide']]);},
   'san-pham/trung':function(){return photoSection('Ảnh thực tế','Bộ 10 chậu trung Ø12','',[['assets/img/web/that-chau-trung.webp','Chậu trung Ø12: miệng 12 cm · đáy 7,5 cm · cao 10,5 cm'],['assets/img/canh-dong-co-2.jpg','Chậu trung đặt cạnh chậu nhỏ'],['assets/img/thong-so-san-pham.jpg','Bảng quy cách từng mã hàng','wide']]);},
-  'san-pham/combo':function(){return photoSection('Ảnh thực tế','Bộ 20 hỗn hợp: 10 nhỏ + 10 trung','',[['assets/img/web/that-hai-co.webp','So sánh cỡ Ø10 (trái) và Ø12 (phải)','wide'],['assets/img/canh-dong-co-2.jpg','Chậu nhỏ và chậu trung đặt cạnh nhau'],['assets/img/thong-so-san-pham.jpg','Bảng quy cách từng mã hàng','wide']]);},
+  'san-pham/combo':function(){return photoSection('Ảnh thực tế','Bộ 20 hỗn hợp: 10 nhỏ + 10 trung','',[['assets/img/web/that-hai-co.webp','So sánh cỡ Ø12 (trái) và Ø10 (phải)','wide'],['assets/img/canh-dong-co-2.jpg','Chậu nhỏ và chậu trung đặt cạnh nhau'],['assets/img/thong-so-san-pham.jpg','Bảng quy cách từng mã hàng','wide']]);},
   'huong-dan':function(){return photoSection('Ảnh hướng dẫn','Bốn bước ươm một mầm xanh','',[['assets/img/huong-dan-4-buoc.jpg','Thẻ hướng dẫn kèm trong hộp: Chuẩn bị – Gieo hạt – Giữ ẩm – Chuyển cây','wide']]);},
   've':function(){return photoSection('Ấn phẩm & hình ảnh thương hiệu','LeafyLoop trong đời sống','',[['assets/img/logo-banner.jpg','Logo LeafyLoop – Vòng tuần hoàn xanh','wide'],['assets/img/billboard.jpg','Hình ảnh thương hiệu trên biển ngoài trời'],['assets/img/ao-dong-phuc.jpg','Áo đồng phục LeafyLoop'],['assets/img/non-dong-phuc.jpg','Nón đồng phục LeafyLoop'],['assets/img/tui-vai.jpg','Túi vải đựng sản phẩm']]);},
   'nha-vuon':function(){return photoSection('Đóng gói','Thùng hàng cho đơn nhà vườn','',[['assets/img/thung-dung-san-pham.jpg','Thùng carton 200 chậu cỡ trung Ø12 – 51 × 39 × 34 cm','wide'],['assets/img/canh-dong-co-3.jpg','Chậu xếp chồng, sẵn sàng đóng bó'],['assets/img/thong-so-san-pham.jpg','Bảng quy cách từng mã hàng','wide']]);},
